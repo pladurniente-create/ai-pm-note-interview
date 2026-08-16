@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 产品笔记面试官"
+  short_description: "根据 AI 产品学习笔记生成十轮递进式模拟面试，并在结束后统一评分复盘"
+  default_prompt: "使用 $ai-pm-note-interview，根据我提供的 AI 产品学习笔记进行十轮模拟面试。"
